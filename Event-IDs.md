@@ -4,6 +4,8 @@ The following Event IDs will appear in the Event Viewer under the "Exodus Event 
 * 100 - INFORMATION - Exodus Service has stopped
 * 101 - INFORMATION - Exodus Service has started
 * 130 - WARNING - Exodus Feature Disabled Notification
+* 140 - INFORMATION - IIS Management Information
+* 149 - ERROR - IIS Management Error
 * 177 - ERROR - ExodusConfig.xml XML Load Error
 * 178 - INFORMATION - ExodusConfig.xml XML Value Output
 * 200 - INFORMATION - Hyper-V Management WQL Output
@@ -14,6 +16,7 @@ The following Event IDs will appear in the Event Viewer under the "Exodus Event 
 * 302 - INFORMATION - Files RoboCopy Output
 * 398 - ERROR - Files PowerShell Error Stream
 * 399 - ERROR - Files Management Exception
+* 499 - ERROR - IIS Management Exception
 * 624 - ERROR - PowerShell VM Backup Incomplete
 * 625 - INFORMATION - PowerShell VM Backup Progress
 * 626 - INFORMATION - PowerShell VM Backup Complete
