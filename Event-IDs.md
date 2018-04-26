@@ -5,6 +5,7 @@ The following Event IDs will appear in the Event Viewer under the "Exodus Event 
 * 101 - INFORMATION - Exodus Service has started
 * 130 - WARNING - Exodus Feature Disabled Notification
 * 140 - INFORMATION - IIS Management Information
+* 148 - WARNING - IIS Management Warning
 * 149 - ERROR - IIS Management Error
 * 177 - ERROR - ExodusConfig.xml XML Load Error
 * 178 - INFORMATION - ExodusConfig.xml XML Value Output
