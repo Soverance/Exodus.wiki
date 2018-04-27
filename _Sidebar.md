@@ -3,6 +3,6 @@
 Docs:
 
 * [Prerequisites](https://github.com/Soverance/Exodus/wiki/Prerequisites)
-* {Configure ExodusConfig.xml](https://github.com/Soverance/Exodus/wiki/Configure-ExodusConfig.xml)
+* [Configure ExodusConfig.xml](https://github.com/Soverance/Exodus/wiki/Configure-ExodusConfig.xml)
 * [Installation and Removal](https://github.com/Soverance/Exodus/wiki/Installation-and-Removal)
 * [Event IDs](https://github.com/Soverance/Exodus/wiki/Event-IDs)
