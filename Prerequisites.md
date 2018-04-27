@@ -15,8 +15,3 @@ The Windows Server you install the Exodus Service on must have the following rol
 ## Configure Network Environment
 * Enable WinRM on all machines that will interact with the Exodus service.  The preferred method is to do this via Group Policy within an Active Directory domain.
 * If backing up to a network share, be sure to grant Full Control permissions over the share to the computer accounts which will interact with the share.
-
-## Configure ExodusConfig.xml
-You must make a copy of the "ExodusConfigSample.xml" file, and rename it to "ExodusConfig.xml"  In the new ExodusConfig.xml file, modify the entries to reflect the configuration for your specific environment.  
-
-When building this project in Visual Studio, know that the "ExodusConfig.xml" file must be present with the installation before this service will run.  In the Solution Explorer, right-click the "ExodusConfig.xml" file and select "Properties", then set the value of the "Copy to Output Directory" attribute to "Copy Always".
