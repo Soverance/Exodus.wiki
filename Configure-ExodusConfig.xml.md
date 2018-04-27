@@ -21,5 +21,5 @@ When building this project in Visual Studio, know that the "ExodusConfig.xml" fi
 
 ### IIS
 * **Site Name** - _The name of the Exodus website served by IIS_
-* **Site Address** - _The URL you wish to bind to this website; note that you will need to manually configure the DNS records for this address wherever your domain's DNS zone is resolved. Soverance recommends hosting this application within your intranet (i.e., with an address that is resolved locally on your LAN)._
+* **Site Address** - _The URL you wish to bind to this website; note that you will need to manually configure the DNS records for this address wherever your domain's DNS zone is resolved. Soverance recommends hosting this application within your intranet (i.e., with an address that is resolved locally on your LAN). For example, if your Active Directory domain is contoso.com, you might host this app at exodus.contoso.com, and simply create a new CNAME record for that name that points to your Exodus server._
 * **Local Path** - _The local file path of the Exodus installation on the server_
