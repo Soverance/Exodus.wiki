@@ -10,7 +10,7 @@ installutil.exe Exodus.exe
 The Exodus service is not designed to be installed directly on a Hyper-V host.  Instead, you must install the service on a remote computer (ideally a dedicated backup server). You can install the service by simply opening an administrative Powershell session, navigating to the "C:\Windows\Microsoft.NET\Framework\v4.0.30319\" directory, and then running the following command:
 
 ```
-./installutil.exe "C:\Exodus\Exodus.exe"
+./installutil.exe "C:\inetpub\wwwroot\Exodus\Exodus.exe"
 ```
 
 where "C:\Exodus\Exodus.exe" is wherever you copied the release files to.
@@ -30,7 +30,7 @@ installutil.exe /u Exodus.exe
 You can uninstall the service on any computer by simply opening an administrative Powershell session, navigating to the "C:\Windows\Microsoft.NET\Framework\v4.0.30319\" directory, and then running the following command:
 
 ```
-./installutil.exe /u "C:\Exodus\Exodus.exe"
+./installutil.exe /u "C:\inetpub\wwwroot\Exodus\Exodus.exe"
 ```
 
 where "C:\Exodus\Exodus.exe" is wherever you copied the release files to.
