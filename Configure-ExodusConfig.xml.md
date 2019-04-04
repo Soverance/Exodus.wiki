@@ -10,9 +10,10 @@ When building this project in Visual Studio, know that the "ExodusConfig.xml" fi
 * **Enable Mirror** - _Whether or not to enable the RoboCopy File Mirror feature; file share mirror is disabled when set to false_
 * **Source** - _The UNC path of the original source file share you wish to replicate_
 * **Destination** - _The UNC path of the destination file share you wish to replicate to_
+> _Exodus does not currently support mirroring more than one file share_
 
 ### Hyper-V
-> This feature creates a full backup of every virtual machine in a Hyper-V cluster.  Our Hyper-V cluster at Soverance contains all the VMs that support our company, such as domain controllers, database servers, and various internal applications.  We're a small company, so we only have one cluster.  _Exodus does not currently support exporting more than one Hyper-V cluster._
+> This feature creates a full backup of every virtual machine in a Hyper-V cluster.  Our Hyper-V cluster at Soverance contains all the VMs that support our company, such as domain controllers, database servers, and various internal applications.  
 * **Export All** - _Whether or not to enable the Hyper-V cluster export feature; Hyper-V export feature is disabled when set to false_
 * **Host To Query** - _The Hyper-V host for which you wish to export all virtual machines_
 * **Backup Destination** - _The UNC path of the destination file share where you wish to store virtual machine images_
@@ -20,6 +21,7 @@ When building this project in Visual Studio, know that the "ExodusConfig.xml" fi
 * **Admin User** - _A user with administrative rights_
 * **Admin Pass** - _The administrator's password_
 * **Domain** - _The name of the Active Directory domain for which the Hyper-V host is a member_
+> _Exodus does not currently support exporting more than one Hyper-V cluster._
 
 ### IIS
 > This feature enables a web interface with which to control and monitor the Exodus service.  _This feature is currently incomplete_.
