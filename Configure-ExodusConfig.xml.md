@@ -12,7 +12,7 @@ When building this project in Visual Studio, know that the "ExodusConfig.xml" fi
 * **Destination** - _The UNC path of the destination file share you wish to replicate to_
 
 ### Hyper-V
-> This feature creates a full backup of every virtual machine in a Hyper-V cluster.  Our Hyper-V cluster at Soverance contains all the VMs that support our company, such as domain controllers, database servers, and various internal applications.
+> This feature creates a full backup of every virtual machine in a Hyper-V cluster.  Our Hyper-V cluster at Soverance contains all the VMs that support our company, such as domain controllers, database servers, and various internal applications.  _Exodus does not currently support exporting more than one Hyper-V cluster._
 * **Export All** - _Whether or not to enable the Hyper-V cluster export feature; Hyper-V export feature is disabled when set to false_
 * **Host To Query** - _The Hyper-V host for which you wish to export all virtual machines_
 * **Backup Destination** - _The UNC path of the destination file share where you wish to store virtual machine images_
