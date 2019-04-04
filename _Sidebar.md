@@ -3,8 +3,8 @@
 Docs:
 
 * [Prerequisites](https://github.com/Soverance/Exodus/wiki/Prerequisites)
-** [WinRM Config](https://github.com/Soverance/Exodus/wiki/Prerequisites)
-** [AD Config](https://github.com/Soverance/Exodus/wiki/Prerequisites)
+    * [WinRM Config](https://github.com/Soverance/Exodus/wiki/Prerequisites)
+    * [AD Config](https://github.com/Soverance/Exodus/wiki/Prerequisites)
 * [NuGet Packages](https://github.com/Soverance/Exodus/wiki/NuGet-Packages)
 * [Configure ExodusConfig.xml](https://github.com/Soverance/Exodus/wiki/Configure-ExodusConfig.xml)
 * [Build](https://github.com/Soverance/Exodus/wiki/Build)
